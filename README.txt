@@ -1,7 +1,2 @@
-TRUE ASSEMBLY WEBSITE UPDATE
-
-Replace index.html at the root of your existing GitHub Pages repository. Keep all existing assets, CNAME and DNS settings unchanged. Commit the replacement. Do not upload the ZIP itself.
-
-VIDEO: The founder quote panel is intentional until a real video is ready. Record a 60–90 second introduction. Upload an MP4 to assets/kelly-intro.mp4, and a caption file to assets/kelly-intro.vtt. Replace the contents of the aside with class personal with the following markup (or send the files for integration):
-<video controls preload="metadata" playsinline><source src="assets/kelly-intro.mp4" type="video/mp4"><track kind="captions" src="assets/kelly-intro.vtt" srclang="en" label="English" default></video>
-No video or new photo is included. Existing logo paths are unchanged.
+Upload index.html, privacy.html, robots.txt and sitemap.xml to the GitHub repository root. Upload the two media files inside assets into the existing assets directory. Preserve all existing logos, CNAME and DNS records. Do not upload the ZIP itself.
+GA4 G-XV67GNKC22 is loaded only after opt-in. Do not install GTM separately. Review the privacy notice and GA4 retention settings before publishing. Captions are not included because the edited audio transcript could not be verified. After publishing, test video, logos, mobile menu, analytics opt-in and GA4 Realtime; submit sitemap.xml in Search Console.
